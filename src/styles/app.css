@@ -20,6 +20,7 @@
 @import "./components/placeholder.css";
 @import "./components/rich_text.css";
 @import "./components/search.css";
+@import "./components/spoiler.css";
 @import "./components/tag.css";
 @import "./components/talk.css";
 @import "./components/timeline.css";

@@ -1,0 +1,39 @@
+---
+interface Props {
+  label?: string
+}
+
+const { label = "Spoiler" } = Astro.props
+const bodyHtml = await Astro.slots.render("default")
+
+// Deterministic ID so static builds stay identical while multiple spoilers on a page stay unique
+function spoilerId(seed: string) {
+  let hash = 2166136261
+
+  for (let index = 0; index < seed.length; index++) {
+    hash ^= seed.charCodeAt(index)
+    hash = Math.imul(hash, 16777619)
+  }
+
+  return `spoiler-${(hash >>> 0).toString(36)}`
+}
+
+const labelId = spoilerId(`${label}:${bodyHtml}`)
+---
+
+<div class="spoiler" data-spoiler>
+  <details class="spoiler__details">
+    <summary class="spoiler__summary">
+      <span class="spoiler__header">
+        <svg class="spoiler__chevron" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+          <path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="spoiler__label" id={labelId}>{label}</span>
+      </span>
+    </summary>
+    <div class="spoiler__body">
+      <div class="spoiler__content" role="region" aria-labelledby={labelId} set:html={bodyHtml} />
+    </div>
+  </details>
+  <canvas class="spoiler__ink" aria-hidden="true"></canvas>
+</div>

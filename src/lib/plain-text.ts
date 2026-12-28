@@ -4,7 +4,7 @@ import { parse, type HTMLElement, type Node } from "node-html-parser"
 // reading times match what the Rails app produced. Figures stand in for Action
 // Text attachments, whose "[caption]" representation the Rails app stripped.
 
-const BLOCKS = [ "h1", "h2", "h3", "h4", "h5", "h6", "p" ]
+const BLOCKS = [ "h1", "h2", "h3", "h4", "h5", "h6", "p", "summary" ]
 const SKIPPED = [ "script", "style", "rt", "rp" ]
 const INLINE_PARENTS = [ "p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "td", "th", "a", "strong", "em", "b", "i", "code", "del", "span" ]
 

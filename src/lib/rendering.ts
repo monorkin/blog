@@ -5,12 +5,13 @@ import { render, type CollectionEntry } from "astro:content"
 import Figure from "~/components/content/Figure.astro"
 import Gallery from "~/components/content/Gallery.astro"
 import Japanese from "~/components/content/Japanese.astro"
+import Spoiler from "~/components/content/Spoiler.astro"
 import Video from "~/components/content/Video.astro"
 
 type RenderableEntry = CollectionEntry<"articles"> | CollectionEntry<"talks">
 
 // Every entry can use these without importing them
-const CONTENT_COMPONENTS = { Figure, Gallery, Japanese, Video }
+export const CONTENT_COMPONENTS = { Figure, Gallery, Japanese, Spoiler, Video }
 
 let container: Promise<AstroContainer> | undefined
 const renderedHtml = new Map<string, Promise<string>>()
@@ -25,14 +26,18 @@ export function renderToHtml(entry: RenderableEntry) {
   return renderedHtml.get(key)!
 }
 
-// The entry's folder goes along as `mediaFolder`, so its media keys can be just file names
+// The entry's folder goes along as `mediaFolder`, so its media keys can be just file names.
+// Container-rendered HTML is used for feeds and plain text, so strip component scripts and styles.
+const INJECTED_ASSETS = /<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi
+
 async function renderEntry(entry: RenderableEntry) {
   const { Content } = await render(entry)
-
-  return (await sharedContainer()).renderToString(Content, {
+  const html = await (await sharedContainer()).renderToString(Content, {
     props: { components: CONTENT_COMPONENTS },
     locals: { mediaFolder: `${entry.collection}/${entry.id}` } as App.Locals
   })
+
+  return html.replace(INJECTED_ASSETS, "")
 }
 
 function sharedContainer() {

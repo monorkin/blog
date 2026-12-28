@@ -1,5 +1,6 @@
 ---
 import type { GetStaticPaths } from "astro"
+import { render } from "astro:content"
 import Layout from "~/layouts/Layout.astro"
 import EntrySeoTags from "~/components/EntrySeoTags.astro"
 import Icon from "~/components/Icon.astro"
@@ -8,6 +9,7 @@ import LinkPreviews from "~/components/LinkPreviews.astro"
 import ArticleNavigation from "~/components/ArticleNavigation.astro"
 import StayUpdatedPrompt from "~/components/StayUpdatedPrompt.astro"
 import { publishedEntries, type Entry } from "~/lib/entries"
+import { CONTENT_COMPONENTS } from "~/lib/rendering"
 import { formatDate, isoTimestamp } from "~/lib/site"
 import { transitionStyles } from "~/lib/view-transitions"
 
@@ -34,6 +36,8 @@ interface Props {
 
 const { article, previousArticle, nextArticle, popularArticles } = Astro.props
 const html = await article.html()
+const { Content } = await render(article.source)
+Astro.locals.mediaFolder = article.mediaFolder
 ---
 
 <Layout section="articles" transitions>
@@ -68,7 +72,9 @@ const html = await article.html()
     </div>
 
     <div class="article__body" data-link-previews>
-      <div class="lexxy-content" set:html={html} />
+      <div class="lexxy-content">
+        <Content components={CONTENT_COMPONENTS} />
+      </div>
     </div>
   </article>
 

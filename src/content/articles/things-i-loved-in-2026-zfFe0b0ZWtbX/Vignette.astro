@@ -1,0 +1,55 @@
+---
+interface Props {
+  kind: "books" | "games" | "video" | "things"
+}
+
+const { kind } = Astro.props
+---
+
+<div class="vignette" data-vignette={kind} aria-hidden="true">
+  <canvas class="vignette__canvas"></canvas>
+</div>
+
+<script>
+  import "./vignettes"
+</script>
+
+<style>
+  .vignette {
+    --vignette-bg: oklch(95.5% 0.004 286.3);
+    --vignette-border: var(--color-border-subtle);
+
+    position: relative;
+    inline-size: 100%;
+    block-size: 6.5rem;
+    margin-block: var(--space-3) var(--space-5);
+    border: 1px solid var(--vignette-border);
+    border-radius: var(--radius-lg);
+    background-color: var(--vignette-bg);
+    overflow: hidden;
+  }
+
+  @media (width >= 600px) {
+    .vignette {
+      block-size: 7.5rem;
+    }
+  }
+
+  .vignette__canvas {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  :global(.color-scheme.color-scheme--dark) .vignette {
+    --vignette-bg: oklch(11.5% 0.004 285.8);
+    --vignette-border: var(--color-border-subtle);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(.color-scheme:not(.color-scheme--light)) .vignette {
+      --vignette-bg: oklch(11.5% 0.004 285.8);
+      --vignette-border: var(--color-border-subtle);
+    }
+  }
+</style>

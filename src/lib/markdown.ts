@@ -9,9 +9,13 @@ import { AUTHOR_NAME, SITE_URL } from "~/lib/site"
 
 // The image a Markdown version links to, the size the lightbox shows
 const IMAGE_WIDTH = 1600
+const MDX_IMPORT = /^[ \t]*import\s+[\s\S]*?\s+from\s+["'][^"']+["'];?[ \t]*\n+/gm
 const COMPONENT = /<(Figure|Video)\b([\s\S]*?)\/>/g
 const GALLERY_TAG = /^[ \t]*<\/?Gallery>[ \t]*\n?/gm
 const JAPANESE = /<Japanese>([\s\S]*?)<\/Japanese>/g
+const SPOILER_OPEN = /<Spoiler\b([^>]*)>/g
+const SPOILER_CLOSE = /<\/Spoiler>/g
+const LOCAL_COMPONENT = /^[ \t]*<[A-Z]\w*\b[^>]*\/>[ \t]*\n+/gm
 const ATTRIBUTE = /(\w+)="([^"]*)"/g
 const ROOT_RELATIVE_LINK = /\]\(\/(?!\/)/g
 
@@ -96,18 +100,33 @@ function snapBody(entry: Entry) {
 }
 
 // A figure becomes an image, with its caption as the alt text, a video a link to the file,
-// a gallery just its figures, and romaji in <Japanese> its kana followed by the reading
+// a gallery just its figures, a spoiler a native <details>, and romaji in <Japanese> its kana
+// followed by the reading
 function withoutComponents(source: string, entry: Entry) {
-  return source.replace(GALLERY_TAG, "").replace(JAPANESE, (_, romaji: string) => japanese(romaji)).replace(COMPONENT, (_, name: string, attributeText: string) => {
-    const attributes = Object.fromEntries([ ...attributeText.matchAll(ATTRIBUTE) ].map(([ , key, value ]) => [ key, value ]))
-    const key = entry.mediaKey(attributes.media)
+  return source
+    .replace(MDX_IMPORT, "")
+    .replace(GALLERY_TAG, "")
+    .replace(SPOILER_OPEN, (_, attributeText: string) => spoilerOpen(attributeText))
+    .replace(SPOILER_CLOSE, "</details>")
+    .replace(JAPANESE, (_, romaji: string) => japanese(romaji))
+    .replace(COMPONENT, (_, name: string, attributeText: string) => {
+      const attributes = Object.fromEntries([ ...attributeText.matchAll(ATTRIBUTE) ].map(([ , key, value ]) => [ key, value ]))
+      const key = entry.mediaKey(attributes.media)
 
-    if (name === "Figure") {
-      return `![${attributes.caption ?? ""}](${variantAtLeast(key, IMAGE_WIDTH)})`
-    } else {
-      return `[${videoLabel(attributes.caption)}](${originalUrl(key)})`
-    }
-  })
+      if (name === "Figure") {
+        return `![${attributes.caption ?? ""}](${variantAtLeast(key, IMAGE_WIDTH)})`
+      } else {
+        return `[${videoLabel(attributes.caption)}](${originalUrl(key)})`
+      }
+    })
+    .replace(LOCAL_COMPONENT, "")
+}
+
+function spoilerOpen(attributeText: string) {
+  const attributes = Object.fromEntries([ ...attributeText.matchAll(ATTRIBUTE) ].map(([ , key, value ]) => [ key, value ]))
+  const label = attributes.label ?? "Spoiler"
+
+  return `<details>\n<summary>${label}</summary>`
 }
 
 function japanese(romaji: string) {

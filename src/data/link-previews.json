@@ -268,6 +268,10 @@
     "description": "Copyleft is the legal technique of granting certain freedoms over copies of copyrighted works with the requirement that the same rights be preserved in derivative works. In this sense, freedoms refers to the use of the work for any purpose, and the ability to modify, copy, share, and redistribute the work, with or without a fee. Licenses which implement copyleft can be used to maintain copyright conditions for works ranging from computer software, to documents, art, and scientific discoveries. Similar approaches have been applied to certain patents.",
     "image": "link-previews/1432-330px-copyleft-svg.png"
   },
+  "https://en.wikipedia.org/wiki/Dark_forest_hypothesis": {
+    "title": "Dark forest hypothesis - Wikipedia",
+    "image": "link-previews/84b05c6c-1280px-yburg-310-vom-fremersberg-gje.jpg"
+  },
   "https://en.wikipedia.org/wiki/Dependency_injection": {
     "title": "Dependency_injection",
     "description": "In software engineering, dependency injection is a programming technique in which an object or function receives other objects or functions that it requires, as opposed to creating them internally. Dependency injection aims to separate the concerns of constructing objects and using them, leading to loosely coupled programs. The pattern ensures that an object or function that wants to use a given service should not have to know how to construct those services. Instead, the receiving \"client\" is provided with its dependencies by external code, which it is not aware of. Dependency injection makes implicit dependencies explicit and helps solve the following problems:How can a class be independent from the creation of the objects it depends on?\nHow can an application and the objects it uses support different configurations?",
@@ -1677,6 +1681,46 @@
     "title": "Tracking online presence with ActionCable | Stanko K.R.",
     "description": "This month I worked on tracking when a device connected and disconnected to a WebSocket backed with ActionCable. At first, this seemed like a simple problem..."
   },
+  "https://store.steampowered.com/app/1395520/The_Seance_of_Blake_Manor/": {
+    "title": "The Séance of Blake Manor on Steam",
+    "description": "The Séance of Blake Manor is a supernatural detective mystery, set in 1897 Ireland, where you investigate the disappearance of Evelyn Deane in a remote hotel full of secrets and other-worldly occurrences.",
+    "image": "link-previews/43d969ad-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/1574580/Strange_Horticulture/": {
+    "title": "Strange Horticulture on Steam",
+    "description": "Strange Horticulture is an occult puzzle game in which you play as the proprietor of a local plant store. Find and identify new plants, pet your cat, speak to a coven, or join a cult. Use your collection of powerful plants to influence the story and unravel Undermere’s dark mysteries.",
+    "image": "link-previews/971fd972-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/2716400/The_Rise_of_the_Golden_Idol/": {
+    "title": "The Rise of the Golden Idol on Steam",
+    "description": "The Award-winning detective saga returns in this standalone sequel to The Case of the Golden Idol. Uncover the truth behind 20 strange cases of crime, death and depravity in the 1970s. The world has changed dramatically - the sins of humanity have not.",
+    "image": "link-previews/d4fb164a-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/2754380/The_Roottrees_are_Dead/": {
+    "title": "The Roottrees are Dead on Steam",
+    "description": "A genealogical mystery straight out of 1998. Scour the early Internet for clues, uncover hidden connections, and piece together the family tree behind the secretive Roottree Corporation.",
+    "image": "link-previews/9f2ee9c0-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/2885870/Strange_Antiquities/": {
+    "title": "Strange Antiquities on Steam",
+    "description": "Become the custodian of a store dealing in occult antiquities. Explore the quaint and gloomy town of Undermere, where strange goings-on and dark mysteries abound. Find and identify arcane artefacts, use your collection to aid the townsfolk with their unusual problems — and remember to pet your cat!",
+    "image": "link-previews/432e18ac-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/3293010/Easy_Delivery_Co/": {
+    "title": "Easy Delivery Co. on Steam",
+    "description": "Easy Delivery Co. is a relaxing driving game with strange secrets. Chill out, make deliveries and get to know the mysterious residents of this scenic mountain town, all while earning well below minimum wage.",
+    "image": "link-previews/8c0dfc05-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/3641000/The_Incident_at_Galley_House/": {
+    "title": "The Incident at Galley House on Steam",
+    "description": "In 1936, something terrible happened at Galley House. Decades later, with a strange contraption that reveals echoes of the past, you must uncover the truth behind this grisly mystery. A new puzzle from the creators of The Roottrees are Dead.",
+    "image": "link-previews/b9e53962-capsule-616x353.jpg"
+  },
+  "https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/": {
+    "title": "Order of the Sinking Star on Steam",
+    "description": "From director Jonathan Blow (Braid, The Witness), Order of the Sinking Star is a massive puzzle adventure set in a realm of magic and enigma. Solve over 1000 interconnected, hand-crafted puzzles, discover unique playable heroes, master evolving gameplay mechanics, and decipher a grand mystery.",
+    "image": "link-previews/20936b63-capsule-616x353.jpg"
+  },
   "https://tailwindcss.com": {
     "title": "Tailwind CSS - Rapidly build modern websites without ever leaving your HTML.",
     "description": "Tailwind CSS is a utility-first CSS framework for rapidly building modern websites without ever leaving your HTML.",
@@ -1769,6 +1813,10 @@
     "title": "Are Your Lights On?: How to Figure Out What the Problem Really Is: Gause, Donald C., Weinberg, Gerald M.: 9780932633163: Amazon.com: Books",
     "description": "Are Your Lights On?: How to Figure Out What the Problem Really Is [Gause, Donald C., Weinberg, Gerald M.] on Amazon.com. *FREE* shipping on qualifying offers. Are Your Lights On?: How to Figure Out What the Problem Really Is"
   },
+  "https://www.amazon.de/-/en/SMALLRIG-Thumb-Cover-FUJIFILM-X100VI-black/dp/B0CYGWW7ZG": {
+    "title": "SMALLRIG Thumb Grip with Hot Shoe Cover for FUJIFILM X100VI/X100V 4566 | Thumb grip with hot shoe cover, integrated silicone pad, ergonomic design, lightweight and portable: Amazon.de: Electronics & Photo",
+    "description": "SMALLRIG Thumb Grip with Hot Shoe Cover for FUJIFILM X100VI/X100V 4566 | Thumb grip with hot shoe cover, integrated silicone pad, ergonomic design, lightweight and portable: Amazon.de: Electronics & Photo"
+  },
   "https://www.backblaze.com/cloud-storage": {
     "title": "Low Cost, High Performance S3 Compatible Object Storage",
     "description": "Backblaze B2 provides unlimited data storage in the cloud at 1/5th the cost of Amazon S3, Microsoft Azure, and Google Cloud.",
@@ -1831,11 +1879,64 @@
     "description": "The WARN Act is designed to prevent financial fallout during layoffs, but tech companies like Twitter might be ignoring the rules.",
     "image": "link-previews/57a87263-what-is-the-warn-act.jpg"
   },
+  "https://www.fujifilm-x.com/global/products/cameras/x100vi/": {
+    "title": "FUJIFILM X100VI | Cameras | FUJIFILM X Series & GFX - Global"
+  },
   "https://www.gnu.org/licenses/rms-why-gplv3.html": {
     "title": "Why Upgrade to GPLv3\n- GNU Project - Free Software Foundation"
   },
   "https://www.gnu.org/licenses/why-not-lgpl.html": {
     "title": "Why you shouldn't use the Lesser GPL for your next library\n- GNU Project - Free Software Foundation"
+  },
+  "https://www.goodreads.com/book/show/11297.Norwegian_Wood": {
+    "title": "Norwegian Wood",
+    "description": "Toru, a quiet and preternaturally serious young college…",
+    "image": "link-previews/d0b04eb5-11297.jpg"
+  },
+  "https://www.goodreads.com/book/show/188543465-the-trading-game": {
+    "title": "The Trading Game: A Confession",
+    "description": "#1 SUNDAY TIMES BESTSELLER • “The Best Wall Street Book…",
+    "image": "link-previews/5d5a4069-188543465.jpg"
+  },
+  "https://www.goodreads.com/book/show/20518872-the-three-body-problem": {
+    "title": "The Three-Body Problem (Remembrance of Earth’s Past, #1…",
+    "description": "Set against the backdrop of China's Cultural Revolution…",
+    "image": "link-previews/e70833a4-20518872.jpg"
+  },
+  "https://www.goodreads.com/book/show/214519414-tower-dungeon-1": {
+    "title": "タワーダンジョン 1 [Tower Dungeon 1]",
+    "description": "邪悪な魔術師は王を弑し、姫をさらって天から降りてきた巨大な建造物「竜の塔」に逃げ去ったーー。 王国の近衛戦団は…",
+    "image": "link-previews/783823c0-214519414.jpg"
+  },
+  "https://www.goodreads.com/book/show/217453594-the-illustrated-meditations": {
+    "title": "The Illustrated Meditations: Life Lessons from Marcus A…",
+    "description": "Stunning artworks bring more than sixty reflections fro…",
+    "image": "link-previews/51eed7a2-217453594.jpg"
+  },
+  "https://www.goodreads.com/book/show/23168817-the-dark-forest": {
+    "title": "The Dark Forest (Remembrance of Earth’s Past, #2)",
+    "description": "In The Dark Forest, Earth is reeling from the revelation of a coming alien invasion—in just four centuries' time.",
+    "image": "link-previews/2360cd17-23168817.jpg"
+  },
+  "https://www.goodreads.com/book/show/241899.Old_Path_White_Clouds": {
+    "title": "Old Path White Clouds: Walking in the Footsteps of the …",
+    "description": "Zen master Thich Nhat Hanh presents the life and teachi…",
+    "image": "link-previews/a661cb65-241899.jpg"
+  },
+  "https://www.goodreads.com/book/show/25451264-death-s-end": {
+    "title": "Death's End (Remembrance of Earth’s Past, #3)",
+    "description": "With The Three-Body Problem, English-speaking readers g…",
+    "image": "link-previews/9450de7e-25451264.jpg"
+  },
+  "https://www.goodreads.com/book/show/29236462-blame-master-edition-1": {
+    "title": "BLAME! MASTER EDITION 1",
+    "description": "In a future version of Earth, there is a city grown so …",
+    "image": "link-previews/58a09a9d-29236462.jpg"
+  },
+  "https://www.goodreads.com/book/show/525803.The_Soul_of_a_New_Machine": {
+    "title": "The Soul of a New Machine",
+    "description": "Tracy Kidder's Pulitzer Prize winning phenomenon! From …",
+    "image": "link-previews/408e6fdd-525803.jpg"
   },
   "https://www.hackjunction.com/": {
     "title": "Hackjunction",
@@ -1903,6 +2004,11 @@
   "https://www.nginx.com/blog/websocket-nginx/": {
     "title": "F5 NGINX Products",
     "image": "link-previews/1382-50491ec88aefbf2b237e9bae8ce66ac8fac75c3d-1200x675.png"
+  },
+  "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/": {
+    "title": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 Exclusive - Nintendo Official Site",
+    "description": "The Nintendo 64™ classic returns for a new generation in 2026, reborn exclusively for Nintendo Switch™ 2!",
+    "image": "link-previews/ce236c06-b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg"
   },
   "https://www.npmjs.com/package/@rails/actioncable": {
     "title": "@rails/actioncable",
@@ -2018,6 +2124,11 @@
     "description": "In many jobs, employees must manage multiple projects or tasks at the same time. A typical workday often entails switching between several work activiâ¦",
     "image": "link-previews/1501-1-s2-0-s0749597809x0004x-cov150h.gif"
   },
+  "https://www.seikowatches.com/global-en/products/prospex/srq047j1": {
+    "title": "SRQ047J1 | Seiko Watch Corporation",
+    "description": "Seiko is one of the few fully integrated watch manufactures. We design and develop our own movements using leading-edge technology.",
+    "image": "link-previews/f668611e-psxprop-sbec021-2000-1000.jpg"
+  },
   "https://www.teloslabs.co/post/full-text-search-with-rails-and-sqlite": {
     "title": "Full-text search with Rails and SQLite",
     "description": "Learn how to use SQLite to do a full-text search with FTS5 and Rails 8",
@@ -2026,10 +2137,60 @@
   "https://www.w3.org/TR/websockets/": {
     "title": "WebSockets Standard"
   },
+  "https://www.youtube.com/@AlecSteele": {
+    "title": "Alec Steele",
+    "description": "At the age of 11 I discovered the craft of blacksmithing and fell in love with it. Since then I have been following my dream of forging steel, learning as much as I can about metalwork and documenting the entire journey on this YouTube channel. \n\nOver the last 15 years of this channel I have forged art, tools, blades, restored machines, visited some of the most interesting factories in the UK and much more. I hope our videos inspire you to pick up some tools and find the joy of making. \n\n\nBusiness Enquiries: alec@delkatalents.com",
+    "image": "link-previews/ca75e0bc-j2jig7ive-nh8ra5mwb23we65f6odzr-59hbzyhow-dxnosctw0n2ida8lnucldl2bijop-rq-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@HarmenHoek": {
+    "title": "Harmen Hoek",
+    "description": "Harmen Hoek is an adventurous YouTube filmmaker, known for silent hiking films that transport viewers into nature through stunning visuals, ambient sounds, and evocative music.\nSupported by Enlightened Equipment, Garage Grown Gear, Bonfus and SOTO.\nEnvironmental Partner of 1% for the Planet.\n\n#hiking #filmmaking #travel #camping #solohiking",
+    "image": "link-previews/47576638-motlzbnzilsfanfb4e9-rvw-vxot7ongm1oahreofcj3sw1xfv5qxjaxu7pmlywiy5ljqcvm-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@NoEngineerHere": {
+    "title": "Not An Engineer",
+    "description": "Degrees are expensive, just make stuff.\n\nBusiness enquiries: NotAnEngineer@lighthouseagents.com",
+    "image": "link-previews/2d830a5b-tefylqcgkkca650k4hqpvdynmtjkc-1qfmz8go8m4ndijoylmjucgxrf4h3iuoxr05eovc1aszs-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@PBoyle": {
+    "title": "Patrick Boyle",
+    "description": "Patrick Boyle is a hedge fund manager, a university professor and a former investment banker. \n\nThis channel is all about quantitative finance. By subscribing you will see videos explaining what is happening in markets right now, you will learn about financial derivatives, corporate finance and how traders use quantitative tools like statistics. You will see interviews with some of the most interesting people in the financial industry.  In addition, you will see some longer form documentaries on the history of financial markets.\n\nTo contact Patrick go to the website http://onfinance.org\n\nDISCLAIMER:\nThis channel is not affiliated with any financial institution. The videos on this channel are for entertainment purposes only and do not constitute financial advice. Those seeking investment advice should seek out a registered professional. Patrick is not responsible for investment actions taken by viewers and his content should not be used as a basis for investment.",
+    "image": "link-previews/b23ac2a2-cq4tu8wkdp-y7yzibxwasszece-3vydlkrxgo08-fufwp-fwl7amdtwy-oewgsw5iwdu-s29w-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@ShidoLab": {
+    "title": "しどらぼ | ShidoLab",
+    "description": "軽トラの荷台に、小さな家を作りました。\nものづくりをして、旅をして、出会った風景を絵に描いています。\nShidoLabの制作と旅の記録。\n\nお仕事のご相談は、下記メールアドレスまで。",
+    "image": "link-previews/7ea7d19c-w9xlhidark1rpdgkp6euc00saoftysilurm26evhaoe-dtgf9pgozphhzxs6jip2no-wnknttg-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
   "https://www.youtube.com/@TenderlovesCoolStuff/streams": {
     "title": "Tenderlove's Cool Stuff",
     "description": "This is my channel for stuff that I think is fun and cool. Thanks for coming!",
     "image": "link-previews/1574-qldxxknxoxk8p6chre-ekgzew46ct9hdhah1w-jxlrahu6-mauxys2eguyiwgxhjhexb1kgt-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@TheRestIsScience": {
+    "title": "The Rest Is Science",
+    "description": "Whether you’re a lifelong science fan or just naturally curious, join mathematician and Celebrity Traitors star Professor Hannah Fry and science creator Michael Stevens (Vsauce) as they dig into the scientific questions that often go unexplored!\n\nPresented by Cancer Research UK",
+    "image": "link-previews/19b9aebe-u-u5u-hard0htaipeep-flhpeqdtay1ieucb2bkdsv-ysoxnbv-8ax-jghyxdhwew6qdmxc9-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@andrazegart": {
+    "title": "Andraz Egart",
+    "description": "A 25-year old adventurer from Slovenia.\n\nI do NOT have any social media other than YouTube, so if you find any accounts using my name, please report them.",
+    "image": "link-previews/40b88e52-ronvw-psymellt3np7bhm-jeeqxuas2oyw2mdbdbtr-clqls0p9nl6vsbeipr5etmd5s-ry-3w-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@chonkyshibacamp": {
+    "title": "Chonky Shiba Camping",
+    "description": "Welcome to Chonky Shiba Camp! 🐕⛺️\n\nJoin Mochi, a spirited Shiba Inu, on his silent camping adventures in the wild. Experience the relaxing sounds of nature (ASMR), cozy tent setups, and delicious campfire cooking—no talking, just peace and paws.\n\nSubscribe to join the pack! 🌲🔥",
+    "image": "link-previews/7c74486d-gcosnox1jo3i6ud4iiptw-yht8klrj5hgtdbnzqffcuqximtpbzhf5obeg8bbcrfidy3jz01-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/@go4x4media": {
+    "title": "Go4x4",
+    "description": "We love camping, offroading and we love videography. You keep watching and we keep filming.\n\nOur new Series \"Sounds of Camping\" is all about nature, epic camping places, nice campfire food cooking, tent, hammock camping, tarp shelters, couple and solo camping trip and of course camping with our Dog \"Ted\"\n\n---\nMailing address:\nEugen Schledewitz\nParcel Collect 10026 66452\nSalisbury East Shopping Centre\n32 Ainsworth Street\nSalisbury QLD 4107",
+    "image": "link-previews/6ff9dc0f-aidro-kwfynp-9m5nmsg2oocno-k4tbxidyxhakw17ecp-qqqr8-s900-c-k-c0x00ffffff-no-rj.jpg"
+  },
+  "https://www.youtube.com/playlist?list=PLX3aHl-pXyv8": {
+    "title": "Toolroom Takeover 2026",
+    "description": "The second round of YouTube Machining Christmas in August - Toolroom Takeover 2026!",
+    "image": "link-previews/461d8b82-studio-square-thumbnail.jpg"
   },
   "https://www.youtube.com/watch?v=2aVyTtxs0GU": {
     "title": "Implementing Object Shapes in CRuby by Jemma Issroff",
@@ -2075,6 +2236,11 @@
     "title": "Kaiser Chiefs - Ruby (Official Video)",
     "description": "Kaiser Chiefs - Ruby (Official Video)Our new album DUCK is out in the wild.Grab it here â https://kaiserchiefs.lnk.to/DuckID Follow https://www.instagram.com...",
     "image": "link-previews/1778-maxresdefault.jpg"
+  },
+  "https://www.youtube.com/watch?v=uFI5WpK2sgg": {
+    "title": "Shouting at Stars: A History of Interstellar Messages",
+    "description": "Since the early 1970s, humanity has sent messages beyond the Solar System in the hopes of contacting another civilization. Some were physically attached to i...",
+    "image": "link-previews/c679fc88-maxresdefault.jpg"
   },
   "https://www.youtube.com/watch?v=vDjW_dRyKXY": {
     "title": "Rails World 2026 Opening Keynote - DHH",

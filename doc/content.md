@@ -118,8 +118,8 @@ The Open Graph and Twitter image is, in order:
 ## MDX components
 
 Articles and talks are MDX. Images and videos use `<Figure>`, `<Gallery>` and `<Video>`,
-and Japanese `<Japanese>`, all from `src/components/content/`, which every entry gets
-without importing them
+Japanese `<Japanese>`, and collapsible spoilers `<Spoiler>`, all from `src/components/content/`,
+which every entry gets without importing them
 (`src/lib/rendering.ts` hands them to the content). An entry names its own media by file
 name, which is looked up in its media folder, `media/originals/<collection>/<folder>/`
 (`new-media` skill):
@@ -150,6 +150,17 @@ separates ん from a following vowel (`kon'ya`). Kana and kanji between
 the tags pass through; kana get readings, kanji don't. `src/lib/kana.ts` does the
 conversion. Excerpts and descriptions leave the readings out, and the Markdown version
 has the kana followed by the whole reading: こんにちは (konnichiha).
+
+`<Spoiler label="Spoilers">` wraps hidden Markdown in a collapsible `<details>` block
+with an animated reveal and an iMessage-style shimmering ink effect while closed
+(`src/scripts/spoilers.ts`). Leave a blank line after the opening tag and before the
+closing tag so MDX parses the Markdown inside. In the Markdown export it becomes a plain
+`<details><summary>…</summary>…</details>`.
+
+One-off components that belong only to a single article can live beside its `index.mdx`
+and be imported there directly; `src/pages/[article].astro` renders MDX `<Content />` so
+their scoped styles and scripts bundle only for that post, and `src/lib/markdown.ts` omits
+MDX `import` lines and self-closing local components from the `.md` export.
 
 The source reads like any Markdown: prose wrapped at 80 columns (list items and quotes
 indented under their marker), blank lines between blocks, `**bold**`, `*italic*`,

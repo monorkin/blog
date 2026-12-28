@@ -3462,6 +3462,91 @@
     "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAkABABoJbACdAEXXTo5ugAA+pjxHBOMnBovy0Dm/WbCCCZtKfHRBG8CjQJxYjTP9K6FmB0mHKwAAAA=",
     "color": "#869863"
   },
+  "articles/things-i-loved-in-2026-zfFe0b0ZWtbX/fujifilm-x100vi.jpg": {
+    "type": "image/jpeg",
+    "bytes": 157678,
+    "width": 1400,
+    "height": 788,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      480,
+      800,
+      1200,
+      1400
+    ],
+    "squares": [
+      512
+    ],
+    "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAkABABoJaQAAheV7LlgAP70MqgNkIj/zXE6kJb5185w4BS9fcrKQ72Eb3+AbX47Wvc2gAA=",
+    "color": "#292929"
+  },
+  "articles/things-i-loved-in-2026-zfFe0b0ZWtbX/norwegian-wood.jpg": {
+    "type": "image/jpeg",
+    "bytes": 63317,
+    "width": 310,
+    "height": 500,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      310
+    ],
+    "squares": [],
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoKABAABABoJYgCdAD0uSKHtVIAAP70md3IvwHwOBv0KQtqg/E8v7DV2/VudpN43hUVGtB/bD5e+aUxxOCUTVyy91JpeZCQAAA=",
+    "color": "#634847"
+  },
+  "articles/things-i-loved-in-2026-zfFe0b0ZWtbX/the-soul-of-a-new-machine.jpg": {
+    "type": "image/jpeg",
+    "bytes": 59184,
+    "width": 332,
+    "height": 500,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      332
+    ],
+    "squares": [],
+    "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoLABAABABoJbACdH8AE330AADKQMXC45PbIIwQBH1wERYtztrW3WOSeQntGsq4n+bKZ5+pIGAVK/NS691OkNnR3R0K5v/JDSQozP5nz+DtY8AA",
+    "color": "#ac5e7d"
+  },
+  "articles/things-i-loved-in-2026-zfFe0b0ZWtbX/the-trading-game.jpg": {
+    "type": "image/jpeg",
+    "bytes": 156996,
+    "width": 326,
+    "height": 500,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      326
+    ],
+    "squares": [],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoKABAABABoJaACdIDZGDbvIC/nigAA/uHRsOOcHmNML3GBlk6UXd6/se3rhnlBrqQVdZTpZDJZtmWTTPltMM7fMC56sS7VSz2Y+n7vYJWrdxUdAAA=",
+    "color": "#62707a"
+  },
+  "articles/things-i-loved-in-2026-zfFe0b0ZWtbX/three-body-problem-special-edition.jpg": {
+    "type": "image/jpeg",
+    "bytes": 74153,
+    "width": 321,
+    "height": 500,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      321
+    ],
+    "squares": [],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoKABAABABoJbACdH8AE4GNrJIAAP21AoFQwCHDujW6itYVPyjlyfE73YIhvKN4ZUM0MrWgF2V8s9wr3+n+seoJgjYbB3SYLO/rkiAA",
+    "color": "#6c827c"
+  },
   "articles/tips-to-improve-your-tests-414733ecbc4-414733ecbc4/giphy.jpg": {
     "type": "image/jpeg",
     "bytes": 11940,

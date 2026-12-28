@@ -1,0 +1,183 @@
+---
+import { findMedia, mediaFolderFor, placeholderStyle, resolveMediaKey, sources, variantAtLeast } from "~/lib/media"
+
+interface Props {
+  media: string
+  alt?: string
+  secondMedia?: string
+  secondAlt?: string
+  layout?: "wide" | "float" | "avatar"
+}
+
+const { media, alt = "", secondMedia, secondAlt = "", layout = "wide" } = Astro.props
+const folder = mediaFolderFor(Astro)
+
+function buildItem(rawMedia: string, itemAlt: string, mode: "wide" | "float" | "avatar", paired: boolean) {
+  const key = resolveMediaKey(rawMedia, folder)
+  const entry = findMedia(key)
+  const imageSources = sources(key)
+
+  let sizes = "(width >= 768px) 768px, 100vw"
+  if (mode === "float") {
+    sizes = "(width >= 600px) 140px, 104px"
+  } else if (mode === "avatar") {
+    sizes = paired ? "(width >= 600px) 88px, 72px" : "(width >= 600px) 108px, 88px"
+  } else if (paired) {
+    sizes = "(width >= 768px) 380px, 50vw"
+  }
+
+  return {
+    alt: itemAlt,
+    width: entry.width!,
+    height: entry.height!,
+    src: variantAtLeast(key, mode === "wide" ? 1200 : 400),
+    extraSources: imageSources.slice(0, -1),
+    fallback: imageSources.at(-1),
+    placeholder: placeholderStyle(key),
+    sizes
+  }
+}
+
+const paired = Boolean(secondMedia)
+const items = [
+  buildItem(media, alt, layout, paired),
+  ...(secondMedia ? [ buildItem(secondMedia, secondAlt, layout, paired) ] : [])
+]
+---
+
+{items.length === 1 && (
+  <div class:list={[ "item-img", `item-img--${layout}` ]}>
+    <picture
+      class:list={[ "item-img__picture", { placeholder: items[0].placeholder } ]}
+      style={`aspect-ratio: ${layout === "avatar" ? "1 / 1" : `${items[0].width} / ${items[0].height}`}; ${items[0].placeholder ?? ""}`}
+    >
+      {items[0].extraSources.map(source => <source type={source.type} srcset={source.srcset} sizes={items[0].sizes} />)}
+      <img
+        class="item-img__img"
+        alt={items[0].alt}
+        loading="lazy"
+        decoding="async"
+        width={items[0].width}
+        height={items[0].height}
+        src={items[0].src}
+        srcset={items[0].fallback?.srcset}
+        sizes={items[0].fallback && items[0].sizes}
+      />
+    </picture>
+  </div>
+)}
+
+{items.length === 2 && (
+  <div class:list={[ "item-pair", `item-pair--${layout}` ]}>
+    {items.map(item => (
+      <div class="item-img item-img--in-pair">
+        <picture
+          class:list={[ "item-img__picture", { placeholder: item.placeholder } ]}
+          style={`aspect-ratio: ${layout === "avatar" ? "1 / 1" : `${item.width} / ${item.height}`}; ${item.placeholder ?? ""}`}
+        >
+          {item.extraSources.map(source => <source type={source.type} srcset={source.srcset} sizes={item.sizes} />)}
+          <img
+            class="item-img__img"
+            alt={item.alt}
+            loading="lazy"
+            decoding="async"
+            width={item.width}
+            height={item.height}
+            src={item.src}
+            srcset={item.fallback?.srcset}
+            sizes={item.fallback && item.sizes}
+          />
+        </picture>
+      </div>
+    ))}
+  </div>
+)}
+
+<style>
+  :global(.lexxy-content h2),
+  :global(.lexxy-content h3),
+  :global(.lexxy-content .spoiler) {
+    clear: both;
+  }
+
+  .item-img {
+    position: relative;
+    z-index: 1;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+
+  .item-img--wide {
+    inline-size: 100%;
+    margin-block: var(--space-3) var(--space-4);
+  }
+
+  .item-img--float {
+    inline-size: 6.5rem;
+    float: inline-end;
+    margin-inline-start: var(--space-4);
+    margin-block: var(--space-1) var(--space-3);
+  }
+
+  .item-img--avatar {
+    inline-size: 5.5rem;
+    float: inline-end;
+    margin-inline-start: var(--space-4);
+    margin-block: var(--space-1) var(--space-3);
+  }
+
+  .item-pair {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+
+  .item-pair--wide {
+    inline-size: 100%;
+    margin-block: var(--space-3) var(--space-4);
+  }
+
+  .item-pair--avatar {
+    inline-size: 9.5rem;
+    float: inline-end;
+    margin-inline-start: var(--space-4);
+    margin-block: var(--space-1) var(--space-3);
+    gap: var(--space-2);
+  }
+
+  .item-img--in-pair {
+    inline-size: 100%;
+  }
+
+  @media (width >= 600px) {
+    .item-img--float {
+      inline-size: 8.75rem;
+      margin-inline-start: var(--space-5);
+    }
+
+    .item-img--avatar {
+      inline-size: 6.75rem;
+      margin-inline-start: var(--space-5);
+    }
+
+    .item-pair--avatar {
+      inline-size: 11.5rem;
+      margin-inline-start: var(--space-5);
+    }
+  }
+
+  .item-img__picture {
+    display: block;
+    inline-size: 100%;
+  }
+
+  .item-img__img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+</style>

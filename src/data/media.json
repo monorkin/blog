@@ -9600,6 +9600,23 @@
     "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAgABABoJZQAAvcaYcgAAP7u88g/JRcucgjOUiNrPCo8AM4NgOOpUa3EQ4AA",
     "color": "#151513"
   },
+  "link-previews/a45a3a39-6agi5gkzdd22exhrnwrsgvvkrpy3rl67aitmn4t-w9lme73vndcea9m0c2mjtzmbztaihsvlor8-s900-c-k-c0x00ffffff-no-rj.jpg": {
+    "type": "image/jpeg",
+    "bytes": 106987,
+    "width": 900,
+    "height": 900,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      400,
+      768
+    ],
+    "squares": [],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQABAABABoJQBYdiHOnnwXwAD+9J5JKf2gB5NqmMzRfTCWa9WWa0Ohxn2el+cdmdHrZ8PcVKLw5ey1bCC1Qggi82/3TF0D5HXaAAAA",
+    "color": "#251817"
+  },
   "link-previews/a661cb65-241899.jpg": {
     "type": "image/jpeg",
     "bytes": 100736,
@@ -9751,6 +9768,23 @@
     "squares": [],
     "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQAgCdASoQABAABABoJbACdH8AgmRv4wfiomAA/ooWX+0OOfN0PszdPKrx9mFz+gMbsUEza2excyo+IkixaIbexisqIec10CmDMqDl7DXAFZfTZ0axGgLfYXoiaPj++fnIJJWusgZ1vKj1iU4RWbVMAa60G0AAAAA=",
     "color": "#756969"
+  },
+  "link-previews/cc08d6f4-biactt2clgcds3tsk-5nicnhjggftnzsdjkue-gza31bl5fvo72-rjlmepdzbcidqobxl-sngw-s900-c-k-c0x00ffffff-no-rj.jpg": {
+    "type": "image/jpeg",
+    "bytes": 38410,
+    "width": 900,
+    "height": 900,
+    "formats": [
+      "webp",
+      "jpeg"
+    ],
+    "widths": [
+      400,
+      768
+    ],
+    "squares": [],
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQABAABABoJbACdH8AGBs4XzCdAAD+93Ta21MTFbIwaktTPkupAi23TIRgyfi/AMDzVZEVnFdnEcE0DUV0AtI8RlgrdzJEAAA=",
+    "color": "#260c0d"
   },
   "link-previews/cceaf3dd-hey-cli.png": {
     "type": "image/png",
